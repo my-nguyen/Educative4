@@ -1,4 +1,4 @@
-package p9_tree_depth_first_search
+package sample.p9_tree_depth_first_search
 
 import TreeNode
 
